@@ -1,0 +1,18 @@
+NatureBloom Secure Checkout Final
+================================
+
+Updated checkout process:
+1. Add a plant or plant package to the cart.
+2. Click Proceed to Checkout.
+3. Customers who are not logged in must choose Login or Register first.
+4. After successful login, the customer is returned to Checkout.
+5. Delivery details are filled only after authentication.
+6. Payment options are Cash on Delivery and Credit / Debit Card only.
+7. Bank Transfer has been removed from both frontend and backend validation.
+
+Run:
+- Start XAMPP MySQL and import database/NatureBloom_Database.sql.
+- Double-click INSTALL_FIRST.bat once if dependencies are not installed.
+- Double-click RUN_PROJECT.bat, or run: npm run dev
+- Frontend: http://localhost:5173
+- Backend: http://localhost:5000

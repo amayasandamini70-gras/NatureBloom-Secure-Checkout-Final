@@ -1,0 +1,19 @@
+{
+  "name": "naturebloom-full-mysql-project",
+  "version": "1.0.0",
+  "private": true,
+  "description": "NatureBloom Plant Nursery Management System - React + Node.js + MySQL (OneDrive friendly npm workspace setup)",
+  "scripts": {
+    "dev": "concurrently \"npm run dev -w naturebloom-backend\" \"npm run dev -w naturebloom-frontend\"",
+    "start": "npm run dev",
+    "backend": "npm run dev -w naturebloom-backend",
+    "frontend": "npm run dev -w naturebloom-frontend"
+  },
+  "dependencies": {
+    "concurrently": "^9.2.1"
+  },
+  "workspaces": [
+    "backend",
+    "frontend"
+  ]
+}
